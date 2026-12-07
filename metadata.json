@@ -1,0 +1,6 @@
+{
+  "name": "ZaloWork Report",
+  "description": "Ứng dụng quản lý nhật ký công việc từ Zalo trên Google Sheets và tổng hợp báo cáo nhanh bằng Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
